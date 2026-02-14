@@ -1,0 +1,56 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 20%, #17223a, #05060b 60%);
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+  color: #e8efff;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+.hud {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 5;
+  background: rgba(5, 8, 16, 0.52);
+  border: 1px solid rgba(148, 188, 255, 0.3);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  backdrop-filter: blur(6px);
+  max-width: min(92vw, 560px);
+}
+
+.hud h1 {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #90e0ff;
+}
+
+.hud p {
+  margin: 0.35rem 0 0.6rem;
+  font-size: 0.86rem;
+  opacity: 0.85;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
